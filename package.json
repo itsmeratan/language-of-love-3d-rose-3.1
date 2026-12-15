@@ -1,0 +1,16 @@
+{
+  "name": "rose-of-love",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A 3D rose made entirely of 'I love you' in many languages. Drag, scroll and zoom.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
